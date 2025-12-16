@@ -7,5 +7,5 @@ title: Semper Laser - Legal
 
 Welcome to Semper Laser's legal documents page.
 
-- [Privacy Policy](semper-laser/privacypolicy)
-- [Terms of Service](semper-laser/termsofservice)
+- [Privacy Policy](privacypolicy)
+- [Terms of Service](termsofservice)
